@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Education and research papers of Lan An, PhD student at Peking University.">
+  <title>Lan An | Academic Homepage</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;500;600&amp;display=swap">
+  <style>
+    :root {
+      color-scheme: light;
+      background: #fff;
+      color: #151515;
+      font: 100%/1.5 "Crimson Pro", Georgia, serif;
+    }
+    body { margin: 0; }
+    .container { width: min(58rem, 100% - 3rem); margin-inline: auto; }
+    .skip {
+      position: absolute;
+      left: .75rem;
+      top: .75rem;
+      transform: translateY(-200%);
+      background: #fff;
+    }
+    .skip:focus { transform: none; }
+    a {
+      color: inherit;
+      text-decoration-color: #888;
+      text-underline-offset: .22em;
+    }
+    a:hover { text-decoration-color: currentColor; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+    .masthead { border-bottom: 1px solid #e6e6e6; }
+    .masthead ul {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: .4rem 1.6rem;
+      margin: 0;
+      padding: .9rem 0;
+      list-style: none;
+    }
+    .masthead a { font-size: 1.0625rem; text-decoration: none; }
+    .masthead a:hover { text-decoration: underline; }
+    .layout {
+      display: grid;
+      grid-template-columns: minmax(0, 12rem) minmax(0, 1fr);
+      gap: clamp(2.25rem, 7vw, 5rem);
+      padding-block: clamp(2.5rem, 7vw, 4.6rem) 4rem;
+    }
+    h1, h2 { margin: 0; line-height: 1.1; }
+    h1 { font-size: 1.75rem; font-weight: 600; }
+    .name-zh { font-size: .75em; }
+    h2 { font-size: 1.57rem; font-weight: 500; }
+    p { margin: .85rem 0 0; }
+    .profile-photo {
+      display: block;
+      width: 100%;
+      max-width: 12rem;
+      height: auto;
+      margin-bottom: 1rem;
+    }
+    section { scroll-margin-top: 1.5rem; }
+    section + section { margin-top: 2.65rem; }
+    .entries { margin: .85rem 0 0; padding-inline-start: 1.3rem; }
+    .entries li + li { margin-top: .45rem; }
+    .publication a { color: #006e9f; text-decoration: none; }
+    .publication a:hover, .publication a:focus-visible { text-decoration: underline; }
+    .publication strong { font-weight: 600; }
+    @media (max-width: 40rem) {
+      .masthead ul { justify-content: flex-start; }
+      .layout { grid-template-columns: minmax(0, 1fr); }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <nav class="container" aria-label="Main navigation">
+      <ul>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#publications">Publication</a></li>
+        <li><a href="#working-papers">Working Papers</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="container layout">
+    <aside class="profile" aria-label="Profile">
+      <img class="profile-photo" src="lan-an.jpg" width="1280" height="1920" alt="Portrait of Lan An">
+      <h1>Lan An <span class="name-zh" lang="zh-CN">安澜</span></h1>
+      <p>PhD Student<br>School of Economics<br>Peking University</p>
+      <p><a href="mailto:anlan@stu.pku.edu.cn">anlan@stu.pku.edu.cn</a></p>
+    </aside>
+
+    <main id="main" tabindex="-1">
+      <section id="education" aria-labelledby="education-title">
+        <h2 id="education-title">Education</h2>
+        <ul class="entries">
+          <li>Ph.D. in Economics, <strong>Peking University</strong>, expected 2028</li>
+          <li>Visiting Ph.D. Student, Harris School of Public Policy, <strong>University of Chicago</strong>, 2025–2026</li>
+          <li>Bachelor in Philosophy, Politics and Economics (PPE), <strong>Wuhan University</strong>, 2023</li>
+          <li>Exchange in Economics &amp; Finance, HKU Business School, <strong>The University of Hong Kong</strong>, 2023</li>
+        </ul>
+      </section>
+
+      <section id="research-interests" aria-labelledby="research-interests-title">
+        <h2 id="research-interests-title">Research Interests</h2>
+        <p>Urban Economics, Environmental Economics, and E-commerce</p>
+      </section>
+
+      <section id="publications" aria-labelledby="publications-title">
+        <h2 id="publications-title">Publication</h2>
+        <ul class="entries">
+          <li class="publication">
+            <strong><a href="https://doi.org/10.1016/j.reseneeco.2023.101407">Gasoline prices, traffic congestion, and carbon emissions</a></strong>
+            (with Jindong Pang and Shulin Shen)
+            <strong><cite>Resource and Energy Economics</cite></strong> 75 (2023): 101407.
+          </li>
+        </ul>
+      </section>
+
+      <section id="working-papers" aria-labelledby="working-papers-title">
+        <h2 id="working-papers-title">Working Papers</h2>
+        <ul class="entries">
+          <li>
+            Online Shopping Cuts Urban Air Pollution Exposure by Redistributing Traffic
+            <br><strong>Lan An</strong>, Cong Peng, Zhenghong Wang, Ruoming Lyu, Long Wang, Yang Yang, Yi Li, Zhenning Dong, Zhou Huang, and Ke Rong
+          </li>
+          <li>
+            Road Access and Clean Technology Adoption: Evidence from Electric Trucks in China
+            <br>Cong Peng, <strong>Lan An</strong>, Yuanning Liang, and Zhaosheng Zhang
+          </li>
+          <li>Beyond Fence: The Value of Urban Parks</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
